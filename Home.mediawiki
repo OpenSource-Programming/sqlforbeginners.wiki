@@ -3,6 +3,8 @@ Welcome to the sqlforbeginners wiki!
 Visit below link For Course Syllabus:
 https://www.youtube.com/watch?v=HXV3zeQKqGY
 
+Sample File name: melissa-week1-createtable-09102020.sql
+
 
 
 
