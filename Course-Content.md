@@ -1,4 +1,4 @@
-Welcome to the sqlforbeginners wiki!
+Welcome to the MySQL Training wiki!
 
 Visit below link For Course Syllabus:
 https://www.youtube.com/watch?v=HXV3zeQKqGY
