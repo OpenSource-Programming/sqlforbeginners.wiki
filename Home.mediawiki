@@ -3,7 +3,7 @@ Welcome to the sqlforbeginners wiki!
 Visit below link For Course Syllabus:
 https://www.youtube.com/watch?v=HXV3zeQKqGY
 
-Sample File name: melissa-week1-createtable-09102020.sql
+Sample File name: melissa-week1-createtable-012021.sql
 
 Find course schedule by clicking on below link:
 https://docs.google.com/spreadsheets/d/1rP5LcERFlgTUozKThziXxMnweAyoVn-kdmAE88Q4rLs/edit?usp=sharing
