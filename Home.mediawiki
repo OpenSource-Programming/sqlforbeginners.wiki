@@ -1,19 +1,23 @@
-Welcome to the sqlforbeginners wiki!
+Our team worked diligently to find a comprehensive training plan for MySQL Training.
 
-Visit below link For Course Syllabus:
-https://www.youtube.com/watch?v=HXV3zeQKqGY
+We are going to form code buddies out of interested coders and make Learning MySQL a collaborative event. 
+So Please RSVP on our meetup page below if you are serious about learning MySQL. 
 
-Sample File name: melissa-week1-createtable-012021.sql
+Meetup page link: **https://www.meetup.com/Open-Source-Programming-Meetup-Group**
 
-Find course schedule by clicking on below link:
-https://docs.google.com/spreadsheets/d/1rP5LcERFlgTUozKThziXxMnweAyoVn-kdmAE88Q4rLs/edit?usp=sharing
+The Training will be a **3 week program** after which you will be assigned a sample project to test your learning.
 
-join us on Discord by clicking on below link:
-https://discord.gg/aA68DT3vyg
 
-Its very important for all attendee's to have a github account. If you don't have one, Please create a github by visiting below link:
-https://github.com/
-Once you create a github account, Share your username on this comment section or on Discord general chat.
-
+**Coders will interacting with each other via Video conferencing hence sharing Video Conferencing Etiquette**:
+* Mute yourself when not speaking.
+* Be on time.
+* Ensure your technology (camera, mic etc...) works correctly.
+* Use technology to fully engage remote participants.
+* Choose the proper software and hardware.
+* Casual Wear is fine but please wear appropriate clothing.
+* Frame the camera correctly.
+Have the right light.
+Look into the camera.
+Pay attention.
 
 
